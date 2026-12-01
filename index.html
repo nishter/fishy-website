@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6edcf">
+  <meta name="description" content="So Many Fishies is an illustrated ocean field guide exploring fish from the sunlit surface to the midnight depths.">
+  <title>So Many Fishies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=EB+Garamond:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ticker" aria-label="Site announcement">
+    <div class="ticker-track"><span>FIELD NOTES FROM THE DEEP</span><b>✳</b><span>ODD FISH • BIG FEELINGS</span><b>✳</b><span>AN ILLUSTRATED OCEAN INDEX</span><b>✳</b><span>FIELD NOTES FROM THE DEEP</span><b>✳</b><span>ODD FISH • BIG FEELINGS</span><b>✳</b></div>
+  </div>
+
+  <header class="site-header">
+    <div class="topline"><a class="brand" href="#">S.M.F. <span>／ EST. 2026</span></a><span class="issue">VOL. 04 · NIPPON RISOGRAPH EDITION</span><a class="index-link" href="#specimens">OPEN THE INDEX ↘</a></div>
+    <div class="header-banner">
+      <div class="fish-cluster left-cluster" aria-hidden="true">
+        <span class="sticker sticker-fish"><svg viewBox="0 0 160 250" aria-hidden="true"><path d="M80 10 C118 42 130 115 103 192 L80 225 L57 192 C30 115 42 42 80 10Z" fill="#f2a34b" stroke="#102f75" stroke-width="4"/><path d="M57 192 L28 245 L68 222 L80 250 L92 222 L132 245 L103 192Z" fill="#f05a45" stroke="#102f75" stroke-width="3"/><path d="M48 80 Q80 60 112 80 M45 110 Q80 90 115 110 M48 140 Q80 120 112 140" fill="none" stroke="#fff1d0" stroke-width="3"/><path d="M58 28 L80 4 L102 28" fill="#25b9c5" stroke="#102f75" stroke-width="2.5"/><path d="M53 95 Q30 85 15 110 Q35 126 56 118 M107 95 Q130 85 145 110 Q125 126 104 118" fill="#25b9c5" stroke="#102f75" stroke-width="2.5"/><circle cx="65" cy="48" r="5" fill="#fff4d4" stroke="#102f75" stroke-width="2"/><circle cx="66" cy="48" r="2" fill="#102f75"/></svg></span><span class="sticker sticker-shell">✺</span><span class="stamp">POST<br>FROM<br>THE SEA</span>
+      </div>
+      <div class="header-center">
+        <p class="eyebrow">THE UNOFFICIAL OCEAN FIELD GUIDE · NO. 004</p>
+        <h1>So Many <em>Fishies</em><span class="title-star">✳</span></h1>
+        <p class="subtitle">A curious little compendium of fins, gills, strange bodies<br class="desktop-only"> and the creatures hiding beneath the blue.</p>
+        <nav aria-label="Ocean depth zones">
+          <a href="#morphology">00. MORPHOLOGY</a><a href="#epipelagic">01. SUNLIGHT</a><a href="#mesopelagic">02. TWILIGHT</a><a href="#bathypelagic">03. MIDNIGHT</a>
+        </nav>
+      </div>
+      <div class="fish-cluster right-cluster" aria-hidden="true">
+        <span class="sticker sticker-orange">◉</span><span class="sticker sticker-fish2"><svg viewBox="0 0 220 150" aria-hidden="true"><path d="M42 76 C78 30 151 34 178 72 C151 112 78 118 42 76Z" fill="#f05f59" stroke="#102f75" stroke-width="3.5"/><path d="M177 72 L213 40 L205 76 L214 110Z" fill="#f6a34b" stroke="#102f75" stroke-width="3"/><path d="M83 42 L105 18 L126 43 M93 108 L112 132 L133 108" fill="#25b9c5" stroke="#102f75" stroke-width="2.5"/><path d="M72 47 Q85 75 72 104" fill="none" stroke="#fff1d0" stroke-width="5"/><path d="M105 56 Q116 65 105 74 M126 53 Q137 64 126 75 M146 55 Q157 66 146 77" fill="none" stroke="#fff1d0" stroke-width="2"/><circle cx="58" cy="64" r="7" fill="#fff4d4" stroke="#102f75" stroke-width="2.5"/><circle cx="59" cy="64" r="3" fill="#102f75"/></svg></span><span class="scribble">KEEP<br>LOOKING<br>↓</span>
+      </div>
+    </div>
+    <div class="wave-slot"><span>↓ SCROLL TO DIVE ↓</span><div class="wave-art" aria-hidden="true"><svg viewBox="0 0 900 54" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path class="wave-back" d="M0 18 C75 -2 125 38 200 18 S325 -2 400 18 S525 38 600 18 S725 -2 800 18 S875 38 950 18 L950 54 L0 54Z"/><path class="wave-front" d="M0 30 C75 10 125 50 200 30 S325 10 400 30 S525 50 600 30 S725 10 800 30 S875 50 950 30 L950 54 L0 54Z"/><path class="wave-detail" d="M0 41 C75 25 125 55 200 41 S325 25 400 41 S525 55 600 41 S725 25 800 41 S875 55 950 41 L950 54 L0 54Z"/></svg></div><span>0 M — 4,000 M</span></div>
+  </header>
+
+  <main>
+    <section class="intro-strip">
+      <span class="section-number">A NOTE BEFORE DIVING</span>
+      <p>Fish are not just fish. They are pressure-proof oddballs, living lanterns, living fossils and masters of disguise. This field guide sorts a few of them by <strong>where they live</strong> and <strong>how their bodies work.</strong></p>
+      <span class="tiny-doodle">≈ ≋ ≈</span>
+    </section>
+
+    <section id="morphology" class="morphology-section">
+      <div class="section-heading"><div><span class="section-number">PLATE I · ANATOMY STUDY</span><h2>Built for the blue.</h2></div><p>A fish's shape is a clue. Look at its fins, mouth, body and gills to understand how it moves, feeds and survives.</p></div>
+      <div class="anatomy-board">
+        <div class="anatomy-copy"><span class="plate-tag">FIG. 001 / GENERAL FISH PLAN</span><h3>Meet the<br><em>basic fish.</em></h3><p>Most fish use paired and unpaired fins to steer, stabilise and move through water. Their gills extract dissolved oxygen as water flows across delicate filaments.</p><div class="fact-stamp">BIOLOGY<br>NOT MAGIC<br>✳</div></div>
+        <div class="fish-diagram" role="img" aria-label="Illustrated fish anatomy diagram with labelled fins, gill cover, lateral line and tail">
+          <svg viewBox="0 0 760 390" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="scales" width="18" height="14" patternUnits="userSpaceOnUse"><path d="M0 7 Q9 -2 18 7" fill="none" stroke="#153b83" stroke-width="1.5" opacity=".42"/></pattern></defs>
+            <path d="M132 190 C210 82 468 72 585 190 C475 305 210 300 132 190Z" fill="#f3a43b" stroke="#102f75" stroke-width="5"/>
+            <path d="M580 190 L704 92 L690 190 L704 288Z" fill="#f05a45" stroke="#102f75" stroke-width="5"/>
+            <path d="M285 103 L350 34 L410 99Z" fill="#25b9c5" stroke="#102f75" stroke-width="4"/>
+            <path d="M294 270 L370 342 L425 274Z" fill="#25b9c5" stroke="#102f75" stroke-width="4"/>
+            <path d="M390 285 L450 345 L475 281Z" fill="#ed6c52" stroke="#102f75" stroke-width="4"/>
+            <path d="M240 260 L185 324 L315 280Z" fill="#ed6c52" stroke="#102f75" stroke-width="4"/>
+            <path d="M155 165 Q200 185 155 220" fill="none" stroke="#102f75" stroke-width="5"/>
+            <path d="M160 190 Q180 190 198 190" stroke="#102f75" stroke-width="3" fill="none"/>
+            <path d="M205 106 Q260 190 205 274" fill="none" stroke="#102f75" stroke-width="5"/>
+            <path d="M215 110 Q250 190 215 270" fill="none" stroke="#fff1c9" stroke-width="3"/>
+            <path d="M220 190 Q390 150 565 190" fill="none" stroke="#102f75" stroke-width="2" stroke-dasharray="6 6"/>
+            <path d="M245 125 Q400 100 540 160 L540 225 Q400 280 245 255Z" fill="url(#scales)" opacity=".9"/>
+            <circle cx="172" cy="164" r="13" fill="#fff4cf" stroke="#102f75" stroke-width="4"/><circle cx="175" cy="164" r="5" fill="#102f75"/>
+            <path d="M132 190 Q112 181 105 190 Q114 203 132 198" fill="#f05a45" stroke="#102f75" stroke-width="3"/>
+            <g fill="none" stroke="#102f75" stroke-width="2.2" stroke-linecap="round"><path d="M330 38 L330 15 L255 15"/><path d="M365 338 L365 365 L285 365"/><path d="M450 342 L485 365 L560 365"/><path d="M230 165 L190 60 L110 60"/><path d="M415 190 L480 95 L560 95"/><path d="M670 190 L715 190"/></g>
+            <g fill="#102f75" font-family="DM Mono, monospace" font-size="13" font-weight="bold"><text x="160" y="53">GILL COVER</text><text x="255" y="12">DORSAL FIN</text><text x="280" y="384">PELVIC FIN</text><text x="560" y="384">ANAL FIN</text><text x="565" y="90">LATERAL LINE</text><text x="640" y="178">CAUDAL FIN</text></g>
+          </svg>
+          <span class="diagram-caption">A simplified external anatomy · not to scale</span>
+        </div>
+        <div class="anatomy-key">
+          <div><b>01 / DORSAL FIN</b><span>Helps prevent rolling and can aid turns.</span></div>
+          <div><b>02 / PECTORAL FINS</b><span>Steering, braking and fine manoeuvres.</span></div>
+          <div><b>03 / PELVIC + ANAL FINS</b><span>Stability and control while swimming.</span></div>
+          <div><b>04 / CAUDAL FIN</b><span>The tail fin; an important source of thrust.</span></div>
+          <div><b>05 / GILLS</b><span>Gas exchange: oxygen in, carbon dioxide out.</span></div>
+          <div><b>06 / LATERAL LINE</b><span>Senses nearby water movement and vibration.</span></div>
+        </div>
+      </div>
+      <div class="mini-facts"><article><span>✳ QUICK FACT</span><b>Not all fish have scales.</b><p>Catfish, for example, have smooth skin rather than the typical overlapping scales.</p></article><article><span>✳ QUICK FACT</span><b>Fish breathe with gills.</b><p>Most extract oxygen from water using thin, highly vascularised gill surfaces.</p></article><article><span>✳ QUICK FACT</span><b>Shape tells a story.</b><p>A streamlined body often suits sustained swimming; flattened bodies suit life near the seafloor.</p></article></div>
+    </section>
+
+    <section id="specimens" class="specimen-intro"><span class="section-number">THE SPECIMEN CABINET · 150+ ENTRIES</span><h2>Who lives <em>where?</em></h2><p>Pick a depth zone, or search the cabinet for a fish by name.</p>
+      <div class="search-row"><label class="search-box"><span>⌕</span><input id="fish-search" type="search" placeholder="Search a specimen… e.g. lanternfish" aria-label="Search fish specimens"></label><div class="filter-buttons"><button class="filter-btn active" data-filter="all">ALL</button><button class="filter-btn" data-filter="sunlight">SUNLIGHT</button><button class="filter-btn" data-filter="twilight">TWILIGHT</button><button class="filter-btn" data-filter="midnight">MIDNIGHT</button></div></div>
+    </section>
+
+    <section id="epipelagic" class="zone-section sunlight-zone">
+      <div class="zone-title"><span class="zone-no">01</span><div><span class="section-number">0–200 METRES · EPipelagic</span><h2>Sunlight zone <small>☼</small></h2><p>Bright, busy and full of photosynthesis-fuelled food webs.</p></div><span class="zone-count" data-zone-count="sunlight">50 SPECIMENS</span><span class="zone-doodle">✹</span></div>
+      <div class="specimen-grid" id="grid-epipelagic"></div>
+    </section>
+    <section id="mesopelagic" class="zone-section twilight-zone">
+      <div class="zone-title"><span class="zone-no">02</span><div><span class="section-number">200–1,000 METRES · MESOPELAGIC</span><h2>Twilight zone <small>☾</small></h2><p>Dim blue light fades. Many residents rise toward the surface at night to feed.</p></div><span class="zone-count" data-zone-count="twilight">50 SPECIMENS</span><span class="zone-doodle">⋆｡°✩</span></div>
+      <div class="specimen-grid" id="grid-mesopelagic"></div>
+    </section>
+    <section id="bathypelagic" class="zone-section midnight-zone">
+      <div class="zone-title"><span class="zone-no">03</span><div><span class="section-number">1,000–4,000 METRES · BATHYPELAGIC</span><h2>Midnight zone <small>✦</small></h2><p>No sunlight reaches here. Cold, dark water and immense pressure shape life.</p></div><span class="zone-count" data-zone-count="midnight">50 SPECIMENS</span><span class="zone-doodle">✧</span></div>
+      <div class="specimen-grid" id="grid-bathypelagic"></div>
+    </section>
+
+    <section class="deep-note"><div class="deep-note-art">深海<br><span>DEEP<br>SEA</span></div><div><span class="section-number">FIELD NOTE Nº 008</span><h2>The ocean is not empty<br>when the light disappears.</h2><p>In the deep sea, bioluminescence can be used to attract prey, communicate or camouflage an animal's silhouette. Many deep-sea animals produce light through chemical reactions, sometimes with the help of symbiotic bacteria.</p><a href="#morphology">BACK TO THE ANATOMY PLATE ↑</a></div></section>
+  </main>
+
+  <footer><div class="footer-mark">S.F.I.G.</div><p>Compiled from established marine biology references.<br>Made for the curious, the tide-poolers and the deep-sea daydreamers.</p><span>END OF ISSUE · 004</span></footer>
+
+  <dialog id="fish-dialog" class="fish-dialog"><button class="dialog-close" aria-label="Close specimen details">×</button><div id="dialog-content"></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
